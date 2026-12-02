@@ -63,7 +63,11 @@ yarn.lock
 wrangler.prod.jsonc
 mailflare-landing
 
-.agents
+# Local agent installs (skills CLI). Keep the committed marketplace and logo.
+.agents/*
+!.agents/plugins/
+!.agents/plugins/**
+!.agents/logo.png
 skills-lock.json
 /dist/
 /tests/.tmp-*

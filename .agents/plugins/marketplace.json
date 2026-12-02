@@ -1,0 +1,21 @@
+{
+	"name": "mailflare",
+	"interface": {
+		"displayName": "Mailflare"
+	},
+	"plugins": [
+		{
+			"name": "mailflare",
+			"description": "Agent skills for deploying, configuring, and developing Mailflare — self-hosted email, calendar, Drive, and MCP.",
+			"source": {
+				"source": "local",
+				"path": "./"
+			},
+			"policy": {
+				"installation": "AVAILABLE",
+				"authentication": "ON_INSTALL"
+			},
+			"category": "Developer Tools"
+		}
+	]
+}

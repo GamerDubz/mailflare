@@ -1,0 +1,24 @@
+{
+	"name": "mailflare",
+	"description": "The Mailflare agent skills marketplace for Claude Code",
+	"owner": {
+		"name": "Mailflare",
+		"url": "https://mailflare.co"
+	},
+	"plugins": [
+		{
+			"name": "mailflare",
+			"displayName": "Mailflare",
+			"source": "./",
+			"description": "Deploy, configure, and develop Mailflare with skills for Cloudflare/Docker/Vercel, databases, providers, MCP, and contributor conventions.",
+			"category": "development",
+			"keywords": [
+				"mailflare",
+				"email",
+				"cloudflare",
+				"mcp",
+				"self-hosted"
+			]
+		}
+	]
+}

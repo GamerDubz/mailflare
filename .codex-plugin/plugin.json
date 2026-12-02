@@ -1,0 +1,43 @@
+{
+	"name": "mailflare",
+	"version": "0.5.7",
+	"description": "Agent skills for deploying, configuring, and developing Mailflare — self-hosted email, calendar, Drive, and MCP.",
+	"author": {
+		"name": "Mailflare",
+		"url": "https://mailflare.co"
+	},
+	"homepage": "https://github.com/hieunc229/mailflare",
+	"repository": "https://github.com/hieunc229/mailflare",
+	"license": "AGPL-3.0",
+	"keywords": [
+		"mailflare",
+		"email",
+		"cloudflare",
+		"mcp",
+		"self-hosted",
+		"calendar"
+	],
+	"skills": "./skills/",
+	"mcpServers": "./.mcp.json",
+	"interface": {
+		"displayName": "Mailflare",
+		"shortDescription": "Deploy and operate Mailflare email with accurate CLI, API, and MCP guidance.",
+		"longDescription": "Skills grounded in Mailflare's real docs and code: Cloudflare, Docker, and Vercel deploys; DATABASE_URL dialects and three-way migrations; per-domain sending/receiving providers; the HTTP MCP server at /mcp; and contributor rules (design system, schema changes, tests). Use when installing Mailflare, wiring domains or databases, connecting an AI client over MCP, or changing this repository.",
+		"developerName": "Mailflare",
+		"category": "Developer Tools",
+		"capabilities": [
+			"Read",
+			"Write",
+			"Interactive"
+		],
+		"websiteURL": "https://mailflare.co",
+		"logo": "./.agents/logo.png",
+		"brandColor": "#0b57d0",
+		"defaultPrompt": [
+			"Deploy Mailflare to my Cloudflare account. Keep the Worker name mailflare and never print API tokens.",
+			"Connect my coding agent to Mailflare MCP at https://mail.example.com/mcp with a key that has MCP access.",
+			"Add a database column to Mailflare and generate migrations for SQLite, PostgreSQL, and MySQL.",
+			"Switch this domain's sending provider to Resend without breaking receiving."
+		]
+	}
+}

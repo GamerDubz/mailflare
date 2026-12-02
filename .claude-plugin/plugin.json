@@ -1,0 +1,22 @@
+{
+	"name": "mailflare",
+	"version": "0.5.7",
+	"description": "Agent skills for deploying, configuring, and developing Mailflare — self-hosted email, calendar, Drive, and MCP.",
+	"author": {
+		"name": "Mailflare",
+		"url": "https://mailflare.co"
+	},
+	"homepage": "https://github.com/hieunc229/mailflare",
+	"repository": "https://github.com/hieunc229/mailflare",
+	"license": "AGPL-3.0",
+	"keywords": [
+		"mailflare",
+		"email",
+		"cloudflare",
+		"mcp",
+		"self-hosted",
+		"calendar"
+	],
+	"skills": "./skills/",
+	"mcpServers": "./.mcp.json"
+}

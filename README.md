@@ -185,6 +185,16 @@ A schema change needs a migration for each database type. See [migrations](docs/
 - [API and integrations](docs/api.md)
 - [Interface languages](docs/localization.md)
 
+## Agent skills
+
+Install Mailflare's agent skills from this repository with any skills-compatible coding agent:
+
+```bash
+npx skills add hieunc229/mailflare
+```
+
+The agent-agnostic marketplace is [`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json). Codex and Claude Code can also load the bundled plugin from a clone (`.codex-plugin/`, `.claude-plugin/`). Skills cover deploy, databases, providers, MCP (`/mcp`), and contributing; point an MCP client at `https://<your-origin>/mcp` with a key that allows MCP access ([docs](docs/email-assistant-and-mcp.md)).
+
 ## License
 
 See [LICENSE](LICENSE).
